@@ -1,0 +1,13 @@
+{
+  "name": "shopledger",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["apps/web", "apps/api"],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web run dev",
+    "dev:api": "npm --workspace apps/api run dev",
+    "test": "npm --workspace apps/web test && npm --workspace apps/web run test:db && npm --workspace apps/api test",
+    "build": "npm --workspace apps/web run build"
+  },
+  "engines": { "node": ">=22.12" }
+}
